@@ -4,10 +4,10 @@ A tiny living wallpaper for two. Your characters stand on both desktops: click t
 
 ## Download
 
-- **Windows 10 and 11:** [Wallmates-Setup.exe](https://github.com/imPrinceKuda/wallmates-downloads/raw/main/1.1/Wallmates-Setup.exe)
-- **Mac, macOS 11 or newer:** [Wallmates-Setup.dmg](https://github.com/imPrinceKuda/wallmates-downloads/raw/main/1.1/Wallmates-Setup.dmg)
+- **Windows 10 and 11:** [Wallmates-Setup.exe](https://github.com/imPrinceKuda/wallmates-downloads/raw/main/1.2/Wallmates-Setup.exe)
+- **Mac, macOS 11 or newer:** [Wallmates-Setup.dmg](https://github.com/imPrinceKuda/wallmates-downloads/raw/main/1.2/Wallmates-Setup.dmg)
 
-Version 1.1. From then on it keeps itself up to date. You can switch that off in the settings, or look for updates there yourself.
+Version 1.2. From then on it keeps itself up to date. You can switch that off in the settings, or look for updates there yourself.
 
 ## The first start
 
