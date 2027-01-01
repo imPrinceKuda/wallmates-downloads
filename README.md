@@ -1,13 +1,13 @@
 # Wallmates
 
-A tiny living wallpaper for two. Your characters stand on both desktops: click to walk around, type to chat, play little games together, draw on one big canvas, furnish a gallery and a house. Works on Windows and Mac, linked with a code.
+A tiny living wallpaper for two. Your characters stand on both desktops: click to walk around, type to chat, play little games together, draw on one big canvas, furnish a gallery and a house, and use your own house as the wallpaper, with your characters on the couch. Works on Windows and Mac, linked with a code.
 
 ## Download
 
-- **Windows 10 and 11:** [Wallmates-Setup.exe](https://github.com/imPrinceKuda/wallmates-downloads/raw/main/1.3/Wallmates-Setup.exe)
-- **Mac, macOS 11 or newer:** [Wallmates-Setup.dmg](https://github.com/imPrinceKuda/wallmates-downloads/raw/main/1.3/Wallmates-Setup.dmg)
+- **Windows 10 and 11:** [Wallmates-Setup.exe](https://github.com/imPrinceKuda/wallmates-downloads/raw/main/1.4/Wallmates-Setup.exe)
+- **Mac, macOS 11 or newer:** [Wallmates-Setup.dmg](https://github.com/imPrinceKuda/wallmates-downloads/raw/main/1.4/Wallmates-Setup.dmg)
 
-Version 1.3. From then on it keeps itself up to date. You can switch that off in the settings, or look for updates there yourself.
+Version 1.4. From then on it keeps itself up to date. You can switch that off in the settings, or look for updates there yourself.
 
 ## The first start
 
